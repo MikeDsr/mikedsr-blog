@@ -203,6 +203,8 @@ a.tag-chip:hover { color: var(--gold-soft); }
 .prose a:hover { color: #fff; text-decoration-color: var(--gold); }
 .prose p, .prose ul, .prose ol { margin: 1em 0; }
 .prose li::marker { color: var(--gold); }
+.prose li > p { margin: .35em 0; }
+.prose li > blockquote { margin: .6em 0 .9em; }
 .prose h2 { margin: 1.9em 0 .6em; font-family: var(--font-serif); font-size: 1.55rem; line-height: 1.4; font-weight: 900; color: #fff; }
 .prose h2::before { content: '✦'; margin-right: .45em; color: var(--gold); font-size: .8em; vertical-align: .08em; text-shadow: 0 0 10px rgba(242, 181, 68, .6); }
 .prose h3 { margin: 1.6em 0 .5em; font-family: var(--font-serif); font-size: 1.22rem; color: #F6F3FF; }
