@@ -1,8 +1,8 @@
 ---
 title: 香橙派搭建宿舍 Linux 服务器实战
-description: 我的第一篇文章：花 300 多块，用香橙派在宿舍搭一台 24 小时在线的小服务器，手把手带你低成本玩转校内 Linux。
+description: 我的第一篇文章：花 300 多块，用香橙派在宿舍搭一台 24 小时在线的小服务器，低成本玩转校内 Linux。
 date: 2026-11-07
-tags: [建站, Linux服务器]
+tags: [Linux服务器]
 series: 搭建香橙派校园服务器
 cover: opi-cover.jpg
 coverAlt: 装在透明亚克力外壳里、插着网线和电源的香橙派
