@@ -1,7 +1,7 @@
 ---
 title: 北航2026年计组实验（高工）
 description: 一起通关计组实验！
-date: 2026-11-17
+date: 2026-12-8
 tags: [课程, 计算机组成]
 series: 北航CS核心专业课通关
 cover: cpu-cover.jpg
@@ -10,7 +10,7 @@ coverAlt: 蓝色背景上的金属 CPU 芯片
 
 计算机组成是6系同学们的首门大课重课，课程分为理论课和实验课两部分，其中最有挑战性的当然是折磨众生，令各届同学闻之色变的实验上机部分了😋，本文也将梳理一下实验部分的要点和流程，以及我的整个上机历程，希望对大家有所帮助😏
 
-> 我的p3~p7所有代码及测试、设计文档均可在[GitHub仓库](https://github.com/MikeDsr/BUAA_CO)或[我的个人代码托管平台](https://git.mikedsr.top/BUAA_CO)中找到
+> 我的p3~p7所有代码及测试、设计文档均可在[GitHub仓库](https://github.com/MikeDsr/BUAA_CO)或[我的个人代码托管平台](https://git.mikedsr.top/MikeDsr/BUAA_CO)中找到
 
 ## 课程情况
 
